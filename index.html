@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="header">
+    <h2 class="logo">Vyshnavi</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle">🌙</button>
+    </nav>
+</header>
+
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1 class="reveal">Hi, I'm <span>Vyshnavi</span></h1>
+        <p class="fade-in">Frontend Developer | UI Enthusiast</p>
+        <button class="cta">Explore My Work</button>
+    </div>
+    <div class="floating-shapes"></div>
+</section>
+
+
+<section class="about" id="about">
+    <img src="myavatar.jpg" alt="Profile">
+    <div>
+        <h2>About Me</h2>
+        <p>
+            I’m a passionate frontend developer who loves creating clean,
+            interactive, and user-friendly interfaces.
+        </p>
+        <ul class="facts">
+            <li>🌍 Languages: Java,HTML,CSS,Javascript,sql</li>
+            <li>💻 Role: Frontend Intern</li>
+            <li>🎨 Interests: UI Design, Animations</li>
+        </ul>
+    </div>
+</section>
+
+
+<section class="gallery" id="gallery">
+    <h2>My Gallery</h2>
+    <div class="gallery-grid">
+        <img src="music.jpg" onclick="openLightbox(this)">
+        <img src="drawing.jpg" onclick="openLightbox(this)">
+        <img src="i1.jpg" onclick="openLightbox(this)">
+    </div>
+</section>
+
+
+<div class="lightbox" id="lightbox">
+    <span onclick="closeLightbox()">✖</span>
+    <img id="lightbox-img">
+</div>
+
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email:kotravyshnavi@email.com</p>
+    <p>LinkedIn | GitHub</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
